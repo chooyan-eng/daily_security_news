@@ -4,13 +4,23 @@
 
 | トピック | 最終更新 | 記事数 |
 |----------|----------|--------|
+| [フェリシモ 不正アクセス・顧客情報漏えいのおそれ（2026年11月）](./felissimo-breach-2026.md) | 2026-11-29 | 1件 |
+| [プレイド「KARTE」不正アクセス・導入企業への情報漏えい波及（2026年11月）](./plaid-karte-breach-2026.md) | 2026-11-29 | 1件 |
+| [アララ「アララメッセージ」不正アクセス事案（2026年10月）](./arara-message-breach-2026.md) | 2026-11-29 | 2件 |
+| [電通デジタル「TONARIWA」不正アクセス・doda利用者情報漏えい（2026年11月）](./dentsu-digital-tonariwa-breach-2026.md) | 2026-11-29 | 1件 |
+| [米コロラド州公式アプリ「myColorado」不正アクセス事案（2026年11月）](./mycolorado-app-breach-2026.md) | 2026-11-29 | 1件 |
+| [香港オクトパス（八達通）サイバー攻撃事案（2026年11月）](./octopus-hong-kong-cyberattack-2026.md) | 2026-11-29 | 1件 |
+| [香港「SmartPLAY」予約システム情報漏えい疑い（2026年11月）](./smartplay-hong-kong-breach-2026.md) | 2026-11-29 | 1件 |
+| [韓国郵政 モバイルインターネット郵便局 不正アクセス事案（2026年11月）](./korea-post-mobile-breach-2026.md) | 2026-11-29 | 1件 |
+| [iOS向けエクスプロイトキット「Coruna」「DarkSword」によるドライブバイ攻撃（2026年）](./ios-coruna-darksword-exploit-kits-2026.md) | 2026-11-29 | 1件 |
+| [Drupalコア インストーラ脆弱性「Fail2Install」CVE-2026-132165／CVE-2026-136716（2026年11月）](./drupal-fail2install-cve-2026-132165.md) | 2026-11-29 | 1件 |
+| [GoDaddy 内部データ流出主張（Inception、2026年11月）](./godaddy-inception-leak-claim-2026.md) | 2026-11-29 | 1件 |
 | [ギフティ eギフト不正発行事案（2026年10〜11月）](./gifty-egift-fraud-2026.md) | 2026-11-05 | 1件 |
 | [ライフネット生命・KDDI 連携システム不正アクセス事案（2026年10〜11月）](./lifenet-kddi-breach-2026.md) | 2026-11-05 | 1件 |
 | [Node-RED CVE-2026-58115 未認証管理API脆弱性の悪用（2026年11月）](./node-red-cve-2026-58115.md) | 2026-11-05 | 1件 |
 | [Midnight Blizzard モバイル水飲み場攻撃（2026年11月）](./midnight-blizzard-mobile-watering-hole-2026.md) | 2026-11-05 | 1件 |
 | [Chainalysis 顧客データ流出事案（2026年10〜11月）](./chainalysis-breach-2026.md) | 2026-11-04 | 1件 |
 | [クラブツーリズム 会員情報流出事案（2026年10〜11月）](./club-tourism-breach-2026.md) | 2026-11-01 | 1件 |
-| [アララ「アララメッセージ」不正アクセス事案（2026年10月）](./arara-message-breach-2026.md) | 2026-10-29 | 1件 |
 | [Northflank セキュリティインシデント（2026年10〜11月）](./northflank-incident-2026.md) | 2026-10-30 | 1件 |
 | [Revolve Group 顧客・決済情報流出事案（2026年11月）](./revolve-group-breach-2026.md) | 2026-11-02 | 1件 |
 | [ノジマオンライン 会員管理システム不正アクセス事案（2026年11月）](./nojima-online-breach-2026.md) | 2026-11-02 | 1件 |
